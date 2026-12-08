@@ -30,6 +30,10 @@ El objetivo es aprender a organizar documentos digitales de manera sencilla, man
 - git pull
 - git clone
 
+## Buenas practicas
+
+Es importante mantener los archivos organizados y utilizar nombres descriptivos.
+
 ## Autor
 
 Paula Brizuela
