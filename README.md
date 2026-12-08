@@ -34,6 +34,13 @@ El objetivo es aprender a organizar documentos digitales de manera sencilla, man
 
 Es importante mantener los archivos organizados y utilizar nombres descriptivos.
 
+## Beneficios de la organizacion digital
+
+- Facilita la busqueda de documentos.
+- Permite mantener ordenada la informacion.
+- Evita la perdida de archivos.
+- Mejora la productividad.
+
 ## Autor
 
 Paula Brizuela
